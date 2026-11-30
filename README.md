@@ -1,45 +1,17 @@
-# INFINITY TV
+## README (EN)
+**INFINITY TV** is a Palestinian project: an Android TV launcher, a phone remote, and companion apps (IPTV player, iCleaner, Quran radio). It is under development.
 
-شاشتك. على طريقتك.
+**This page is an experimental test archive.** Every file here is a test build made during development. These are not stable releases, and some were never confirmed on a real TV. Each build lists what we know it contains and what is known not to work or was not confirmed. Where notes were not recorded, we say so rather than guess.
 
-واجهة تشغيل (لانشر) لتلفزيون أندرويد بهوية INFINITY، مع تطبيق هاتف مرافق للتحكم وإرسال الخلفيات. منتج فلسطيني قيد التطوير، وكل ميزة موسومة بحالتها الفعلية.
+Only APK files are published. The source code is private and is not offered under an open-source licence. Each file is listed with its version code in SHA256SUMS (full SHA-256 values). All files use the same Infinity TV signing key.
 
-## التطبيقات
+The existing release "v1.0" is unchanged.
 
-| التطبيق | الجهاز | الإصدار | التحميل |
-| --- | --- | --- | --- |
-| INFINITY TV Launcher | تلفزيون Android TV | 1.0.1 | [تحميل APK](https://github.com/anasghalioun/infinity-tv/releases/latest/download/infinity-launcher-1.0.1.apk) |
-| تطبيق التحكم (Remote) | هاتف Android | 1.0.4 | [تحميل APK](https://github.com/anasghalioun/infinity-tv/releases/latest/download/InfinityTV-Remote-1.0.4.apk) |
+## README (AR)
+**INFINITY TV** مشروع فلسطيني: لانشر لتلفزيون أندرويد، وريموت للهاتف، وتطبيقات مرافقة (مشغّل IPTV وiCleaner وراديو القرآن). المشروع قيد التطوير.
 
-الموقع والحسابات وتفعيل Pro: https://infinity-tv.infinity-tv.workers.dev
+**هاي الصفحة أرشيف تجريبي.** كل الملفات هون نسخ اختبار انعملت خلال التطوير، مش إصدارات مستقرة، وبعضها ما تأكد تشغيله على تلفزيون حقيقي. لكل نسخة بنكتب اللي نعرف إنه فيها واللي ما اشتغل أو ما تأكد. وإذا الملاحظات ما انسجّلت بنقول هيك بدل ما نخمّن.
 
-## المميزات
+بننشر ملفات APK فقط. كود المصدر خاص وما في ترخيص مفتوح له. لكل ملف رقم النسخة (code) وبصمة SHA-256 كاملة بملف SHA256SUMS. كل الملفات موقّعة بنفس مفتاح Infinity TV.
 
-### INFINITY TV Launcher (للتلفزيون)
-
-- الشاشة الرئيسية بتطبيقاتك وفتح الإعدادات — مجاني
-- شاشة الاتصال بالشبكة — مجاني
-- مواقيت الصلاة وتنبيه الأذان — مجاني
-- تغيير خلفية الشاشة من الهاتف — مجاني
-- تعديل الألوان والكتابات وإنشاء ثيم مخصص — Pro
-- تنظيم التطبيقات في مجلدات — Pro
-- ملف شخصي لكل فرد من العائلة — Pro
-- قفل التطبيقات، Bridge — قيد التطوير
-
-### تطبيق التحكم (للهاتف)
-
-- ربط بالتلفزيون وتحكم عن بعد
-- اختيار صورة خلفية من الهاتف وإرسالها للتلفزيون — مجاني
-- تصميم ثيم مخصص بالألوان والكتابات — Pro
-
-### IPTV
-
-- تطبيق IPTV مستقل منفصل — قيد التطوير. لا يتضمن اشتراكات ولا قنوات ولا أفلام ولا مسلسلات مدفوعة؛ المحتوى يضيفه المستخدم بنفسه (اشتراكه الخاص أو قائمة تشغيله) ويُدار بشكل منفصل عن INFINITY TV.
-
-## ملاحظات
-
-- المنتج ما زال قيد التطوير والاختبار، وفحص الربط الكامل بين الهاتف والتلفزيون لم يكتمل بعد.
-
-## تواصل
-
-عبر صفحة «من نحن» في الموقع: https://infinity-tv.infinity-tv.workers.dev
+الإصدار الحالي "v1.0" ما تغيّر.
